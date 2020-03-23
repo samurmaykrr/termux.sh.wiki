@@ -8,4 +8,4 @@
 
 Directory names in a path are separated with `/` on Unix, but `\` on Windows.
 
-`..` means ‘the directory above the current one’;`.` on its own means ‘the current directory’.
+`..` means ‘the directory above the current one’; `.` on its own means ‘the current directory’.
